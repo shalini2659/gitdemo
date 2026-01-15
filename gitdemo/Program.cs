@@ -11,7 +11,7 @@ namespace gitdemo
 
             var app = builder.Build();
 
-            // Configure the HTTP request pipeline.second change
+            // Configure the HTTP request pipeline.second changesdjqwui
             if (!app.Environment.IsDevelopment())
             {
                 app.UseExceptionHandler("/Home/Error");
